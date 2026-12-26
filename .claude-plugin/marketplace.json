@@ -1,0 +1,6 @@
+{
+  "name": "truyenanim",
+  "owner": { "name": "anhnbt" },
+  "metadata": { "description": "Video hoạt hình kể chuyện từ bài đọc Tiếng Việt." },
+  "plugins": [{ "name": "truyenanim", "source": "./", "description": "Dựng video hoạt hình kể chuyện từ bài đọc Tiếng Việt tiểu học, có giọng đọc và phụ đề." }]
+}

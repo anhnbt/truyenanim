@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+out/
+/truyen/
+*.mp4
+*.wav
+*.mp3
+*.zip

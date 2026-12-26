@@ -1,0 +1,8 @@
+{
+  "name": "truyenanim",
+  "version": "0.1.0",
+  "description": "Dựng video hoạt hình kể chuyện từ bài đọc Tiếng Việt tiểu học: nét màu nước và bút chì màu vẽ bằng code, giọng đọc tiếng Việt, phụ đề, từ khó và câu hỏi cho con suy nghĩ.",
+  "author": { "name": "anhnbt" },
+  "license": "MIT",
+  "keywords": ["remotion", "video", "vietnamese", "tts", "kids", "reading"]
+}

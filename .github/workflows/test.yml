@@ -1,0 +1,24 @@
+name: test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test tests/*.test.mjs
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      # Dựng truyện mẫu từ máy trắng, không tiếng
+      - run: node skills/truyenanim/run.mjs setup
+      - run: node skills/truyenanim/run.mjs new truyen/thu
+      - run: node skills/truyenanim/run.mjs validate truyen/thu
+      - run: node skills/truyenanim/run.mjs voice truyen/thu --giong none
+      - run: node skills/truyenanim/run.mjs draw truyen/thu
+      - run: node skills/truyenanim/run.mjs preview truyen/thu
+      - run: node skills/truyenanim/run.mjs render truyen/thu
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xem-thu
+          path: truyen/thu/out/xem/bang-*.png

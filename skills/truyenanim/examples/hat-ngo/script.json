@@ -1,0 +1,23 @@
+{
+  "id": "hat-ngo",
+  "ten": "Hạt ngô của Gà Tơ",
+  "giong": { "ke": "Quỳnh Anh", "ga": "Ngọc Huyền" },
+  "toc_do": 0.85,
+  "noi_bat": ["ùng ục"],
+  "canh": [
+    { "id": "mo", "hinh": "Biển tên truyện, Gà Tơ vẫy cánh chào", "loi": [["ke", "Chào con! Con đã tự đọc bài một lần rồi phải không? Giờ mình cùng xem lại câu chuyện nhé."]] },
+    {
+      "id": "nhat-ngo",
+      "hinh": "Gà Tơ cúi nhìn hạt ngô to bên đống rơm, Vịt Bông đi tới",
+      "loi": [["ke", "Sáng sớm, Gà Tơ nhặt được một hạt ngô thật to bên đống rơm."], ["ke", "Đúng lúc ấy, Vịt Bông đi tới, bụng đói kêu ùng ục."]]
+    },
+    {
+      "id": "chia-doi",
+      "hinh": "Hạt ngô tách làm đôi, một nửa bay sang phía Vịt Bông, hai bạn cùng cười",
+      "loi": [["ke", "Gà Tơ tách hạt ngô làm đôi rồi đưa cho bạn một nửa."], ["ga", "Tụi mình san sẻ nhé, ăn chung mới vui!"]],
+      "tu_kho": ["san sẻ", "San sẻ là chia cho người khác một phần của mình."],
+      "hoi": { "cau": "Đố con biết, vì sao Gà Tơ vẫn vui khi chỉ còn nửa hạt ngô?", "goi_y": "Vì bạn hết đói, và hai bạn được ăn cùng nhau." }
+    },
+    { "id": "ket", "hinh": "Hai bạn đứng cạnh nhau vẫy chào", "hoi_truoc": true, "hoi": { "cau": "Con đã san sẻ điều gì với bạn chưa?" }, "loi": [["ke", "Con kể cho bố mẹ nghe nhé. Rồi mình mở bài đọc ra làm câu hỏi nào!"]] }
+  ]
+}
